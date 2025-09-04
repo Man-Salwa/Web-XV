@@ -1,0 +1,340 @@
+@font-face {
+    font-family: "Inter";
+    src: url('./fonts/Inter/Inter-VariableFont_opsz\,wght.ttf');
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0f1e;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #0d111f;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header img {
+  width: 120px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #335DD2;
+}
+
+button {
+  background: #335DD2;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #274bb3;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.hero-left button {
+  margin-top: 20px;
+}
+
+/* Login Card */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.login-card {
+  background: #101828;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.login-card h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #1c2333;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.login-card button {
+  width: 100%;
+}
+
+/* Partners Section */
+.partners-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.partners-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.partners-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.partners-logos img {
+  max-height: 40px;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.partners-logos img:hover {
+  opacity: 1;
+}
+
+/* About Us Section */
+.hero h2 {
+  color: #335DD2;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.hero-right img {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* Crypto Section */
+.crypto-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.crypto-section h2 {
+  color: #335DD2;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.crypto-section h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.crypto-image {
+  width: 90%;
+  max-width: 700px;
+  border-radius: 10px;
+}
+
+/* Call to Action */
+.CTA {
+  text-align: center;
+  background: #101828;
+  padding: 80px 20px;
+  margin-top: 60px;
+  border-radius: 12px;
+}
+
+.CTA__title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.CTA__subtitle {
+  color: #cbd5e1;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  background: #0d111f;
+  padding: 40px 60px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-left img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.footer-left p {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.footer-middle h4,
+.footer-right h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-middle ul,
+.footer-right ul {
+  list-style: none;
+}
+
+.footer-middle a,
+.footer-right a {
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: color 0.3s;
+}
+
+.footer-middle a:hover,
+.footer-right a:hover {
+  color: #335DD2;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.footer-bottom a {
+  color: #335DD2;
+  text-decoration: none;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+/* Tablets (max width 1024px) */
+@media (max-width: 1024px) {
+  header {
+    padding: 15px 30px;
+  }
+  .nav {
+    gap: 15px;
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .hero-left h1 {
+    font-size: 36px;
+  }
+  .login-card {
+    width: 280px;
+    margin-top: 20px;
+  }
+}
+
+/* Mobile (max width 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .hero-left h1 {
+    font-size: 28px;
+  }
+  .hero-left p {
+    font-size: 16px;
+  }
+  .hero-left button {
+    width: 100%;
+  }
+  .login-card {
+    width: 100%;
+    max-width: 320px;
+  }
+  .partners-logos {
+    gap: 20px;
+  }
+  .crypto-section h1 {
+    font-size: 28px;
+  }
+  .CTA__title {
+    font-size: 28px;
+  }
+  footer {
+    padding: 20px;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
